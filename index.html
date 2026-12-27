@@ -14,13 +14,13 @@
   <meta property="og:site_name" content="Prime Story" />
   <meta property="og:title" content="Prime Story | Moda para viver sua história" />
   <meta property="og:description" content="Moda autoral contemporânea em Laranjeiras/SE. Pagamentos seguros via Stripe com Cartão de Crédito e Pix." />
-  <meta property="og:image" content="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1200&q=85" />
+  <meta property="og:image" content="/public/assets/instagram/perfil-02.jpg" />
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Prime Story | Moda para viver sua história" />
   <meta name="twitter:description" content="Moda autoral contemporânea em Laranjeiras/SE. Pagamentos seguros via Stripe com Cartão e Pix." />
-  <meta name="twitter:image" content="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1200&q=85" />
+  <meta name="twitter:image" content="/public/assets/instagram/perfil-02.jpg" />
 
   <!-- Structured Data JSON-LD -->
   <script type="application/ld+json">
@@ -50,158 +50,94 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="src/views/main.css" />
+<link rel="stylesheet" href="src/views/navigation.css">
 </head>
 <body>
-  <div class="announcement">
-    ENTREGA LOCAL EM LARANJEIRAS/SE E REGIÃO EM ATÉ 24H <span>·</span> FRETE GRÁTIS BRASIL A PARTIR DE R$ 199 <span>·</span> ATÉ 3X SEM JUROS
-  </div>
+  <div class="announcement">PRIME STORY · ATENDIMENTO PELO WHATSAPP</div>
 
   <header class="site-header">
-    <button class="icon-button mobile-menu" aria-label="Abrir menu de navegação">☰</button>
-    <a class="brand" href="#top" aria-label="Prime Story Home">prime <em>story</em></a>
-    <nav class="main-nav" aria-label="Navegação principal">
-      <a href="pages/novidades.html">Novidades</a>
-      <a href="pages/feminino.html">Feminino</a>
-      <a href="pages/masculino.html">Masculino</a>
-      <a href="pages/acessorios.html">Acessórios</a>
-      <a href="pages/politicas.html">Políticas & Ajuda</a>
-    </nav>
-    <div class="header-actions">
-      <div class="search-field">
-        <input id="globalSearch" type="search" placeholder="Buscar peça ou categoria..." aria-label="Buscar peça" />
+  <button class="icon-button mobile-menu" aria-label="Abrir menu" aria-expanded="false">☰</button>
+  <a class="brand" href="index.html" aria-label="Prime Story Home">prime <em>story</em></a>
+  <nav class="main-nav" aria-label="Navegação principal">
+    <a href="pages/novidades.html">Novidades</a>
+    <details class="department-menu">
+      <summary>Departamentos</summary>
+      <div class="department-links">
+        <a href="pages/feminino.html">Moda feminina</a>
+        <a href="index.html?tipo=vestidos#catalogo">Vestidos</a>
+        <a href="index.html?tipo=looks#catalogo">Looks completos</a>
+        <a href="index.html#catalogo">Toda a coleção</a>
       </div>
-      <button class="text-button" id="adminToggle" aria-haspopup="dialog" aria-label="Abrir painel administrativo">Admin</button>
-      <button class="icon-button" id="searchToggle" aria-label="Navegar até o catálogo">⌕</button>
-      <button class="icon-button cart-button" id="cartToggle" aria-label="Abrir sacola de compras">
-        🛒 <span class="cart-count" aria-live="polite">0</span>
-      </button>
-    </div>
-  </header>
+    </details>
+    <a href="pages/atendimento.html">Atendimento</a>
+  </nav>
+  <div class="header-actions">
+    <form class="search-field" action="index.html" method="get" role="search">
+      <input name="busca" type="search" placeholder="Buscar produtos" aria-label="Buscar produtos">
+      <button type="submit" aria-label="Pesquisar">⌕</button>
+    </form>
+  </div>
+</header>
 
   <main id="top">
     <section class="hero">
       <div class="hero-copy">
         <p class="eyebrow">Coleção 2026 · Laranjeiras, SE</p>
         <h1>Vista a sua<br><i>próxima história.</i></h1>
-        <p class="hero-text">Peças autorais com caimento impecável que acompanham o ritmo dos seus dias e ficam para os seus melhores momentos.</p>
+        <p class="hero-text">Conheça a coleção Prime Story e consulte preços e disponibilidade pelo WhatsApp.</p>
         <a class="button button-dark" href="#catalogo">Explorar coleção <span>↗</span></a>
       </div>
       <div class="hero-image">
-        <img data-instagram-slot="0" src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1400&q=85" alt="Mulher em look de moda contemporânea Prime Story" />
+        <img data-instagram-slot="0" src="/public/assets/instagram/perfil-02.jpg" alt="Mulher em look de moda contemporânea Prime Story" />
         <div class="hero-stamp">new<br><strong>season</strong></div>
       </div>
     </section>
 
-    <section class="category-strip" id="novidades">
-      <div>
-        <span class="category-number">01</span>
-        <h2>O novo<br><i>essencial.</i></h2>
-      </div>
-      <a class="arrow-link" href="#catalogo">Ver tudo <span>→</span></a>
-    </section>
+    
 
-    <section class="category-grid">
-      <a class="category-card tall" href="pages/feminino.html">
-        <img data-instagram-slot="1" src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=85" alt="Coleção feminina" loading="lazy" />
-        <span>Feminino <b>↗</b></span>
-      </a>
-      <a class="category-card" href="pages/masculino.html">
-        <img data-instagram-slot="2" src="https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=900&q=85" alt="Coleção masculina" loading="lazy" />
-        <span>Masculino <b>↗</b></span>
-      </a>
-      <a class="category-card" href="pages/acessorios.html">
-        <img data-instagram-slot="3" src="https://images.unsplash.com/photo-1612902456551-333ac5afa26e?auto=format&fit=crop&w=900&q=85" alt="Acessórios" loading="lazy" />
-        <span>Acessórios <b>↗</b></span>
-      </a>
-    </section>
+    
 
     <section class="catalog-section" id="catalogo">
       <div class="section-heading">
         <div>
           <p class="eyebrow">Curadoria Prime</p>
-          <h2>Escolhas da <i>semana</i></h2>
+          <h2>Nossa <i>coleção</i></h2>
         </div>
         <div class="catalog-tools">
           <button class="filter-button active" data-filter="Todos">Todos</button>
           <button class="filter-button" data-filter="Feminino">Feminino</button>
-          <button class="filter-button" data-filter="Masculino">Masculino</button>
-          <button class="filter-button" data-filter="Acessórios">Acessórios</button>
-          <select id="sortSelect" aria-label="Ordenar produtos">
-            <option value="featured">Em destaque</option>
-            <option value="low">Menor preço</option>
-            <option value="high">Maior preço</option>
-          </select>
+          
+          
+          
         </div>
       </div>
       <div class="product-grid" id="productGrid"></div>
     </section>
 
-    <section class="editorial-banner">
-      <div>
-        <p class="eyebrow">Prime na vida real</p>
-        <h2>Seu estilo,<br><i>do seu jeito.</i></h2>
-        <a class="button button-light" href="https://instagram.com/_primestory" target="_blank" rel="noopener noreferrer">@_primestory <span>↗</span></a>
-      </div>
-      <img data-instagram-slot="4" src="https://images.unsplash.com/photo-1485230895905-ec40ba36b9bc?auto=format&fit=crop&w=1400&q=85" alt="Editorial de moda Prime Story" loading="lazy" />
-    </section>
+    <div id="siteSections"></div>
 
-    <section class="instagram-section">
-      <p class="eyebrow">@_primestory</p>
-      <h2>Vem viver com a gente.</h2>
-      <div class="insta-grid">
-        <img data-instagram-slot="5" src="https://images.unsplash.com/photo-1525507119028-ed4c629a60a3?auto=format&fit=crop&w=500&q=80" alt="Look Prime Story" loading="lazy" />
-        <img data-instagram-slot="6" src="https://images.unsplash.com/photo-1485968579580-b6d095142e6e?auto=format&fit=crop&w=500&q=80" alt="Look Prime Story" loading="lazy" />
-        <img data-instagram-slot="7" src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=500&q=80" alt="Look Prime Story" loading="lazy" />
-        <img data-instagram-slot="8" src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=500&q=80" alt="Look Prime Story" loading="lazy" />
-      </div>
-    </section>
+    
   </main>
 
   <footer class="site-footer">
-    <div class="footer-brand">
-      <a class="brand" href="#top">prime <em>story</em></a>
-      <p>Moda autoral para viver sua história.<br>Boutique física em Laranjeiras, Sergipe.</p>
-      <p style="font-size: 11px; margin-top: 10px; color: var(--gold);">Pagamentos 100% seguros com Stripe (Cartão & Pix)</p>
-    </div>
-
-    <div>
-      <h4>Coleções</h4>
-      <a href="pages/novidades.html">Novidades 2026</a>
-      <a href="pages/feminino.html">Feminino</a>
-      <a href="pages/masculino.html">Masculino</a>
-      <a href="pages/acessorios.html">Acessórios</a>
-    </div>
-
-    <div>
-      <h4>Institucional & CDC</h4>
-      <a href="pages/politicas.html#trocas">Trocas e Devoluções (CDC)</a>
-      <a href="pages/politicas.html#envio">Prazos e Entregas</a>
-      <a href="pages/politicas.html#privacidade">Privacidade (LGPD)</a>
-      <a href="pages/politicas.html#termos">Termos de Compra</a>
-      <a href="pages/politicas.html#contato">Fale Conosco / SAC</a>
-    </div>
-
-    <div>
-      <h4>Histórias Exclusivas</h4>
-      <p class="footer-note">Assine nossa newsletter para receber convites e lançamentos em primeira mão.</p>
-      <form class="newsletter" onsubmit="event.preventDefault(); alert('Obrigado! Seu e-mail foi cadastrado com sucesso.');">
-        <input type="email" placeholder="seu melhor e-mail" aria-label="Seu melhor e-mail" required />
-        <button type="submit" aria-label="Cadastrar e-mail">→</button>
-      </form>
-    </div>
-
-    <!-- Informações Obrigatórias pelo Decreto do E-commerce (Decreto nº 7.962/2013) -->
-    <div class="footer-legal-badge">
-      <strong>Prime Story Comércio de Vestuário Ltda.</strong> · CNPJ: 45.182.903/0001-44<br>
-      Rua Presidente Getúlio Vargas, 105, Centro Histórico · Laranjeiras - SE · CEP: 49170-000<br>
-      Atendimento ao Consumidor (SAC): sac@primestory.com.br · WhatsApp: (79) 99999-9999 · Seg a Sex das 09h às 18h
-    </div>
-
-    <div class="footer-bottom">
-      © 2026 Prime Story. Todos os direitos reservados.
-      <span>Feito em Laranjeiras/SE com intenção & arte autoral.</span>
-    </div>
-  </footer>
+  <div class="footer-brand">
+    <a class="brand" href="index.html">prime <em>story</em></a>
+    <p>Moda para viver sua história.</p>
+  </div>
+  <div><h4>Navegue</h4><div data-footer-collections></div></div>
+  <div><h4>Ajuda e atendimento</h4>
+    <a href="pages/atendimento.html">Central de atendimento</a>
+    <a href="pages/politicas.html#trocas">Trocas e devoluções</a>
+    <a href="pages/politicas.html#envio">Entregas e retirada</a>
+    <a href="https://wa.me/5579981076281" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a>
+  </div>
+  <div><h4>Institucional</h4>
+    <a href="pages/sobre.html">Sobre a Prime Story</a>
+    <a href="pages/politicas.html#privacidade">Política de privacidade</a>
+    <a href="pages/politicas.html#termos">Termos de compra</a>
+  </div>
+  <div class="footer-bottom">© Prime Story. Todos os direitos reservados.</div>
+</footer>
 
   <div class="overlay" id="overlay"></div>
 
@@ -283,11 +219,13 @@
   <script src="src/models/order-model.js"></script>
   <script src="src/services/storage-service.js"></script>
   <script src="src/services/commerce-service.js"></script>
-  <script src="src/services/instagram-assets.js"></script>
+  
   <script src="src/views/catalog-view.js"></script>
   <script src="src/views/admin-view.js"></script>
   <script src="src/controllers/store-controller.js"></script>
-  <script src="src/controllers/admin-controller.js"></script>
+  
   <script src="src/controllers/bootstrap-controller.js"></script>
+<script src="src/services/navigation.js"></script>
+<script src="src/services/site-content.js"></script>
 </body>
-</html>
+</html>

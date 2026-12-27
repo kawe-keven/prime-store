@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Gerenciar loja | Prime Story</title>
+  <link rel="stylesheet" href="/src/views/admin-editor.css">
+</head>
+<body>
+  <header class="editor-header">
+    <div><strong>Prime Story</strong><span>Gestão da loja</span></div>
+    <a href="/index.html">Ver vitrine ↗</a>
+  </header>
+  <main class="editor-layout">
+    <aside>
+      <h1>Painel de edição</h1>
+      <nav id="editorNav" aria-label="Áreas de edição"></nav>
+    </aside>
+    <section class="editor-main">
+      <div class="editor-actions">
+        <button id="saveContent" class="primary">Salvar alterações</button>
+        <button id="exportContent">Exportar conteúdo</button>
+        <label class="import-label">Importar conteúdo<input id="importContent" type="file" accept=".json,application/json" hidden></label>
+      </div>
+      <p id="editorStatus" role="status"></p>
+      <div id="editorContent"></div>
+    </section>
+  </main>
+  <script src="/src/services/admin-editor.js"></script>
+</body>
+</html>

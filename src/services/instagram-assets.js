@@ -1,22 +1,24 @@
-const photoAssets = [
-  'public/assets/instagram/post-01.jpg',
-  'public/assets/instagram/post-02.jpg',
-  'public/assets/instagram/post-03.jpg',
-  'public/assets/instagram/post-04.jpg',
-  'public/assets/instagram/post-05.jpg',
-  'public/assets/instagram/post-06.jpg',
-  'public/assets/instagram/post-07.jpg',
-  'public/assets/instagram/post-08.jpg',
-  'public/assets/instagram/post-09.jpg'
+// Imagens editoriais locais. Produtos mantêm a imagem vinculada ao seu cadastro.
+const primeEditorialPhotos = [
+  'public/assets/instagram/perfil-01.jpg',
+  'public/assets/instagram/perfil-02.jpg',
+  'public/assets/instagram/perfil-03.jpg',
+  'public/assets/instagram/perfil-04.jpg',
+  'public/assets/instagram/perfil-05.jpg',
+  'public/assets/instagram/perfil-06.jpg',
+  'public/assets/instagram/perfil-07.jpg',
+  'public/assets/instagram/perfil-08.jpg',
+  'public/assets/instagram/perfil-09.jpg'
 ];
 
-window.PrimeInstagramAssets = photoAssets;
+const primeSiteRoot = new URL('../../', document.currentScript.src);
+window.PrimeInstagramAssets = primeEditorialPhotos;
 
 document.addEventListener('DOMContentLoaded', () => {
-  document.querySelectorAll('[data-instagram-slot]').forEach((image, index) => {
-    if (window.PrimeInstagramAssets[index]) image.src = window.PrimeInstagramAssets[index];
-  });
-  document.querySelectorAll('#productGrid .product-image img').forEach((image, index) => {
-    if (window.PrimeInstagramAssets[index]) image.src = window.PrimeInstagramAssets[index];
+  document.querySelectorAll('[data-instagram-slot]').forEach(image => {
+    const slot = image.dataset.instagramSlot;
+    if (slot !== '' && primeEditorialPhotos[slot]) {
+      image.src = new URL(primeEditorialPhotos[slot], primeSiteRoot).href;
+    }
   });
 });

@@ -1,0 +1,174 @@
+{
+  "brand": "Prime Story",
+  "tagline": "Moda para viver sua história.",
+  "whatsapp": "5579981076281",
+  "hero": {
+    "eyebrow": "Coleção Prime Story",
+    "title": "Vista a sua",
+    "emphasis": "próxima história.",
+    "description": "Conheça nossa coleção e faça seu pedido pelo WhatsApp.",
+    "image": "/public/assets/instagram/perfil-01.jpg"
+  },
+  "catalogTitle": "Nossa coleção",
+  "collections": [
+    {
+      "id": "feminino",
+      "name": "Moda feminina"
+    },
+    {
+      "id": "vestidos",
+      "name": "Vestidos"
+    }
+  ],
+  "sections": [
+    {
+      "id": "colecao",
+      "title": "Explore a coleção",
+      "description": "Moda feminina Prime Story",
+      "image": "/public/assets/instagram/perfil-02.jpg",
+      "collectionId": "feminino",
+      "enabled": true
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "sku": "LOOK-01",
+      "name": "Vestido branco acetinado",
+      "category": "Feminino",
+      "price": null,
+      "stock": null,
+      "sizes": [],
+      "inquiryOnly": true,
+      "image": "/public/assets/instagram/perfil-02.jpg",
+      "source": "https://www.instagram.com/_primestory/p/DhTeXNbkWVh/",
+      "description": "Consulte preço, tamanhos e disponibilidade pelo WhatsApp.",
+      "collectionId": "vestidos"
+    },
+    {
+      "id": 2,
+      "sku": "LOOK-02",
+      "name": "Vestido amarelo",
+      "category": "Feminino",
+      "price": null,
+      "stock": null,
+      "sizes": [],
+      "inquiryOnly": true,
+      "image": "/public/assets/instagram/perfil-03.jpg",
+      "source": "https://www.instagram.com/_primestory/p/DhTeM0-xVLQ/",
+      "description": "Consulte preço, tamanhos e disponibilidade pelo WhatsApp.",
+      "collectionId": "vestidos"
+    },
+    {
+      "id": 3,
+      "sku": "LOOK-03",
+      "name": "Vestido branco midi",
+      "category": "Feminino",
+      "price": null,
+      "stock": null,
+      "sizes": [],
+      "inquiryOnly": true,
+      "image": "/public/assets/instagram/perfil-04.jpg",
+      "source": "https://www.instagram.com/_primestory/p/DhTc9QYEcSj/",
+      "description": "Consulte preço, tamanhos e disponibilidade pelo WhatsApp.",
+      "collectionId": "vestidos"
+    },
+    {
+      "id": 4,
+      "sku": "LOOK-04",
+      "name": "Vestido branco com saia em camadas",
+      "category": "Feminino",
+      "price": null,
+      "stock": null,
+      "sizes": [],
+      "inquiryOnly": true,
+      "image": "/public/assets/instagram/perfil-05.jpg",
+      "source": "https://www.instagram.com/_primestory/p/DhTb0pRkS7B/",
+      "description": "Consulte preço, tamanhos e disponibilidade pelo WhatsApp.",
+      "collectionId": "vestidos"
+    },
+    {
+      "id": 5,
+      "sku": "LOOK-05",
+      "name": "Conjunto vermelho",
+      "category": "Feminino",
+      "price": null,
+      "stock": null,
+      "sizes": [],
+      "inquiryOnly": true,
+      "image": "/public/assets/instagram/perfil-06.jpg",
+      "source": "https://www.instagram.com/_primestory/p/DhTbo-ukaMb/",
+      "description": "Consulte preço, tamanhos e disponibilidade pelo WhatsApp.",
+      "collectionId": "feminino"
+    },
+    {
+      "id": 6,
+      "sku": "LOOK-06",
+      "name": "Look listrado azul e branco",
+      "category": "Feminino",
+      "price": null,
+      "stock": null,
+      "sizes": [],
+      "inquiryOnly": true,
+      "image": "/public/assets/instagram/perfil-07.jpg",
+      "source": "https://www.instagram.com/_primestory/p/DhTa7urEcVv/",
+      "description": "Consulte preço, tamanhos e disponibilidade pelo WhatsApp.",
+      "collectionId": "feminino"
+    },
+    {
+      "id": 7,
+      "sku": "LOOK-07",
+      "name": "Look branco com shorts vermelho",
+      "category": "Feminino",
+      "price": null,
+      "stock": null,
+      "sizes": [],
+      "inquiryOnly": true,
+      "image": "/public/assets/instagram/perfil-08.jpg",
+      "source": "https://www.instagram.com/_primestory/p/DhTaqkjEdo0/",
+      "description": "Consulte preço, tamanhos e disponibilidade pelo WhatsApp.",
+      "collectionId": "feminino"
+    },
+    {
+      "id": 8,
+      "sku": "LOOK-08",
+      "name": "Vestido verde",
+      "category": "Feminino",
+      "price": null,
+      "stock": null,
+      "sizes": [],
+      "inquiryOnly": true,
+      "image": "/public/assets/instagram/perfil-09.jpg",
+      "source": "https://www.instagram.com/_primestory/p/DhTak0BRu48/",
+      "description": "Consulte preço, tamanhos e disponibilidade pelo WhatsApp.",
+      "collectionId": "vestidos"
+    }
+  ],
+  "footer": {
+    "about": "A Prime Story é uma loja de moda com presença física e virtual.",
+    "contact": "Consulte preços, tamanhos e disponibilidade pelo WhatsApp."
+  },
+  "logo": "",
+  "policies": {
+    "trocas": {
+      "title": "Trocas e devoluções",
+      "text": "Para solicitar uma troca ou devolução, entre em contato pelo WhatsApp e informe a peça e os dados do pedido."
+    },
+    "envio": {
+      "title": "Entregas e retirada",
+      "text": "Consulte com a loja as opções, os valores e os prazos de entrega ou retirada antes de concluir o pedido."
+    },
+    "privacidade": {
+      "title": "Política de privacidade",
+      "text": "Para dúvidas sobre o uso dos seus dados no atendimento e nos pedidos, entre em contato com a loja."
+    },
+    "termos": {
+      "title": "Termos de compra",
+      "text": "Os pedidos e pagamentos são combinados pelo WhatsApp. Confirme preço, disponibilidade e condições com a equipe."
+    },
+    "contato": {
+      "title": "Fale conosco",
+      "text": "Utilize o WhatsApp da loja para atendimento e informações sobre pedidos."
+    }
+  }
+}

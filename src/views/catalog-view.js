@@ -2,7 +2,7 @@ window.PrimeViews = window.PrimeViews || {};
 
 window.PrimeViews.catalog = {
   productCard(product, formatCurrency, isFavorite = false) {
-    const installments = Math.floor(product.price / 3);
+    const installments = Math.ceil(product.price * 100 / 3) / 100;
     const sizesBadge = (product.sizes || []).slice(0, 3).join(' · ');
 
     return `
@@ -23,8 +23,8 @@ window.PrimeViews.catalog = {
             <div class="product-category">${product.category} ${sizesBadge ? `· Tam: ${sizesBadge}` : ''}</div>
           </div>
           <div class="product-pricing">
-            <div class="product-price">${formatCurrency(product.price)}</div>
-            <small class="product-installments">3x de ${formatCurrency(installments)}</small>
+            <div class="product-price">${product.price != null ? formatCurrency(product.price) : 'Preço a consultar'}</div>
+            <small class="product-installments">Pedido pelo WhatsApp</small>
           </div>
         </div>
       </article>
@@ -51,7 +51,22 @@ window.PrimeViews.catalog = {
   },
 
   productDetail(product, formatCurrency) {
-    const installments = Math.floor(product.price / 3);
+    if (product.inquiryOnly) {
+      const price = product.price != null ? ` — ${formatCurrency(product.price)}` : '';
+      const message = encodeURIComponent(`Olá! Gostaria de pedir ${product.name} (ref. ${product.sku})${price}. Podem confirmar tamanhos, disponibilidade e pagamento?`);
+      return `
+        <div class="product-detail">
+          <div class="detail-gallery"><img class="detail-image" src="${product.image}" alt="${product.name}" /></div>
+          <div class="detail-copy">
+            <p class="eyebrow">Coleção Prime Story · ${product.sku}</p>
+            <h2>${product.name}</h2>
+            <p class="price">${product.price != null ? formatCurrency(product.price) : 'Preço a consultar'}</p>
+            <p class="product-desc">${product.description}</p>
+            <a class="button button-dark full" href="https://wa.me/${window.PrimeSite?.whatsapp || '5579981076281'}?text=${message}" target="_blank" rel="noopener noreferrer">Pedir pelo WhatsApp ↗</a>
+          </div>
+        </div>`;
+    }
+    const installments = Math.ceil(product.price * 100 / 3) / 100;
     const sizes = product.sizes || ['P', 'M', 'G'];
 
     return `

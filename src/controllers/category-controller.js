@@ -1,4 +1,5 @@
-window.addEventListener('DOMContentLoaded', () => {
+window.addEventListener('DOMContentLoaded', async () => {
+  await window.PrimeContentReady;
   const grid = document.querySelector('#categoryProducts');
   const category = document.body.dataset.category;
   const catalog = window.PrimeModels?.catalog;

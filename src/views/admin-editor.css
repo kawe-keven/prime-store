@@ -1,0 +1,23 @@
+*{box-sizing:border-box}
+body{margin:0;background:#f6f3ed;color:#24211e;font:15px/1.5 Arial,sans-serif}
+button,input,textarea,select{font:inherit}
+button,.import-label{cursor:pointer;border:1px solid #d7cfc4;background:white;padding:10px 16px;border-radius:5px;color:inherit}
+button.primary{background:#24211e;color:white;border-color:#24211e}
+a{color:inherit}
+.editor-header{display:flex;justify-content:space-between;align-items:center;background:#24211e;color:white;padding:20px 5vw}
+.editor-header strong{font:26px Georgia,serif}.editor-header span{margin-left:18px;color:#d4c7b7}
+.editor-layout{display:grid;grid-template-columns:240px minmax(0,1fr);gap:35px;max-width:1350px;margin:auto;padding:35px 5vw}
+.editor-layout h1,.editor-main h2{font-family:Georgia,serif;font-weight:500}
+.editor-layout h1{font-size:27px}.editor-main h2{font-size:30px;margin:12px 0}
+#editorNav{display:grid;gap:8px}#editorNav button{text-align:left}#editorNav button.active{background:#ded4c6}
+.editor-actions{display:flex;gap:8px;flex-wrap:wrap}
+#editorStatus{min-height:24px;color:#52643b}
+.edit-card{background:white;border:1px solid #ded6cb;border-radius:8px;padding:22px;margin:15px 0}
+.edit-card h3{margin:0 0 16px}
+.edit-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+.edit-field{display:grid;gap:5px;font-size:13px;color:#50483f}
+.edit-field input,.edit-field textarea,.edit-field select{width:100%;border:1px solid #d4cbc0;background:#fff;padding:10px;border-radius:4px;color:#24211e}
+.edit-field textarea{min-height:85px;resize:vertical}
+.wide{grid-column:1/-1}.image-preview{width:110px;height:130px;object-fit:cover;border-radius:4px}
+.remove-item{margin-top:14px;color:#963c2d}
+@media(max-width:750px){.editor-layout{grid-template-columns:1fr;gap:12px}.edit-fields{grid-template-columns:1fr}#editorNav{display:flex;flex-wrap:wrap}}

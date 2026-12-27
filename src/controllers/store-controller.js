@@ -14,6 +14,12 @@ window.PrimeControllers.store = {
   selectedShippingPrice: 0,
 
   init() {
+    const params = new URLSearchParams(window.location.search);
+    this.activeSearch = params.get('busca') || '';
+    this.catalogType = params.get('tipo') || '';
+    this.collectionId = params.get('colecao') || '';
+    const searchField = document.querySelector('.search-field input[name="busca"]');
+    if (searchField) searchField.value = this.activeSearch;
     this.storage = window.PrimeServices?.storage || {
       read: (k, fb) => { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : fb; } catch { return fb; } },
       write: (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} }
@@ -159,19 +165,20 @@ window.PrimeControllers.store = {
       checkoutBtn.addEventListener('click', () => this.startStripeCheckout());
     }
 
-    // Mobile menu toggle
-    const mobileMenu = document.querySelector('.mobile-menu');
-    if (mobileMenu) {
-      mobileMenu.addEventListener('click', () => {
-        const nav = document.querySelector('.main-nav');
-        if (nav) nav.classList.toggle('open');
-      });
-    }
   },
 
   renderCatalog() {
     if (!this.catalog || !this.views) return;
     let list = this.catalog.getAll();
+    if (this.collectionId) {
+      const collection = window.PrimeSite?.collections.find(c => c.id === this.collectionId);
+      if (collection && collection.id !== 'feminino') {
+        list = list.filter(product => product.collectionId === collection.id);
+      }
+    }
+    if (this.catalogType === 'vestidos') {
+      list = list.filter(product => product.name.toLowerCase().startsWith('vestido'));
+    }
 
     // Filtro por categoria
     if (this.activeFilter && this.activeFilter !== 'Todos') {
@@ -331,7 +338,7 @@ window.PrimeControllers.store = {
     // Frete
     let shippingPrice = 0;
     if (this.shippingResult && this.shippingResult.valid) {
-      shippingPrice = (subtotal >= 199 && this.shippingResult.isFreeByValue) ? 0 : this.selectedShippingPrice;
+      shippingPrice = this.selectedShippingPrice;
     }
 
     const total = Math.max(0, subtotal - discount + shippingPrice);
